@@ -32,7 +32,7 @@ if (form) {
       '',
       f.get('message')
     ].join('\n');
-    const EMAIL = 'service@danesgaragedoors.com'; // update when the real email is set
+    const EMAIL = 'quotes@danesgds.com'; // update when the real email is set
     window.location.href = `mailto:${EMAIL}?subject=${encodeURIComponent('Quote request from ' + f.get('name'))}&body=${encodeURIComponent(body)}`;
     note.textContent = 'Opening your email app. If nothing opens, please call us instead.';
   });
